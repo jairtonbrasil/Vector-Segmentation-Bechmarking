@@ -1,0 +1,32 @@
+agno
+python-dotenv
+qdrant-client
+anthropic
+ollama
+
+# pdf parser
+pypdf
+
+# chunking library
+chonkie
+
+# configuration
+packaging
+importlib-metadata
+
+# evals
+ragas
+deepeval
+
+# llama-index
+llama-index 
+llama-index-llms-openai
+
+# markitdown
+markitdown[all]
+
+# spacy for chunking
+spacy
+
+# streamlit for dashboards
+streamlit

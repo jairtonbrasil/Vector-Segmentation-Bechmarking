@@ -1,0 +1,11 @@
+.env
+evaluate.py
+documento.pdf
+questions.csv
+ragas_full_report.csv
+rag_benchmark_report.csv
+dashboard.py
+myenv
+__pycache__
+qdrant_storage
+rag_benchmark_results.csv
